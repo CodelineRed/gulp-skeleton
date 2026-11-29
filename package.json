@@ -1,7 +1,7 @@
 {
     "name": "gulp-skeleton",
-    "version": "7.1.0",
-    "commitDate": "2024-10-05T11:00:00+02:00",
+    "version": "8.0.0-dev",
+    "commitDate": "2026-11-29T12:30:00+01:00",
     "description": "Skeleton to create templates with Gulp",
     "type": "module",
     "keywords": [
@@ -36,33 +36,34 @@
         "url": "git://github.com/CodelineRed/gulp-skeleton.git"
     },
     "engines": {
-        "node": ">= 18.17"
+        "node": ">=22"
     },
     "devDependencies": {
-        "@fancyapps/ui": "^5.0.36",
-        "@fortawesome/fontawesome-free": "^6.6.0",
+        "@fancyapps/ui": "^6.1.15",
+        "@fortawesome/fontawesome-free": "^7.3.1",
         "bootstrap": "^5.3.3",
         "browser-sync": "^3.0.3",
-        "chalk": "^5.3.0",
+        "chalk": "^6.0.1",
         "cookieconsent": "^3.1.1",
         "cookieconsent-scss-less": "^3.0.6",
         "cssuseragent": "^2.1.31",
-        "del": "^7.1.0",
+        "del": "^9.0.1",
         "gulp": "^4.0.2",
-        "gulp-autoprefixer": "^9.0.0",
+        "gulp-autoprefixer": "^10.0.0",
         "gulp-clean-css": "^4.3.0",
         "gulp-concat": "^2.6.1",
         "gulp-eslint": "^6.0.0",
         "gulp-favicons": "^4.0.1",
         "gulp-if": "^3.0.0",
         "gulp-imagemin": "^9.1.0",
-        "gulp-sass": "^5.1.0",
+        "gulp-sass": "^6.0.1",
         "gulp-sass-lint": "^1.4.0",
         "gulp-sourcemaps": "^3.0.0",
         "gulp-uglify-es": "^3.0.0",
-        "jquery": "^3.7.1",
-        "sass": "1.77.6",
-        "slick-carousel": "^1.8.1",
+        "jquery": "^4.1.0",
+        "patch-package": "^8.0.1",
+        "sass": "1.78.0",
+        "slick-carousel": "^2.0.0",
         "vanilla-lazyload": "^19.1.3"
     },
     "scripts": {
@@ -71,9 +72,15 @@
         "docker-website": "docker-compose up -d && gulp browserSyncInit",
         "docker-website-reload": "docker-compose up -d && gulp",
         "lint": "gulp lint",
-        "postinstall": "node npm-postinstall.js",
+        "postinstall": "node npm-postinstall.js && patch-package",
         "start": "gulp",
         "watch": "gulp watch",
         "website": "gulp browserSyncInit"
+    },
+    "allowScripts": {
+        "es5-ext@0.10.64": true,
+        "gifsicle@5.3.0": true,
+        "mozjpeg@8.0.0": true,
+        "optipng-bin@7.0.1": true
     }
 }

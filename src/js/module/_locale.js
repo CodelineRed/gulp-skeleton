@@ -26,6 +26,9 @@ let _locale = {
             allowLink: 'Cookies zulassen',
             policy: 'Cookie-Richtlinie',
             href: '#datenschutz'
+        },
+        general: {
+            'fb-l10n': 'de_DE'
         }
     },
     'en-us': {
@@ -41,6 +44,9 @@ let _locale = {
             allowLink: 'Allow cookies',
             policy: 'Cookie Policy',
             href: '#privacypolicy'
+        },
+        general: {
+            'fb-l10n': 'en_EN'
         }
     }
 };
