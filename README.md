@@ -14,14 +14,14 @@
 - [Links](#links)
 
 ## Included
-- [jQuery 3](http://jquery.com)
+- [jQuery 4](http://jquery.com)
 - [Bootstrap 5](https://getbootstrap.com)
-- [Font Awesome 6](https://fontawesome.com)
-- [Slick Carousel 1](http://kenwheeler.github.io/slick/)
+- [Font Awesome 7](https://fontawesome.com)
+- [Slick Carousel 2](http://kenwheeler.github.io/slick/)
 - [LazyLoad 19](https://www.andreaverlicchi.eu/vanilla-lazyload/)
 - [CSS User Agent 2](https://www.npmjs.com/package/cssuseragent)
 - [Cookieconsent 3](https://github.com/insites/cookieconsent)
-- [Fancyapps 5](https://fancyapps.com/)
+- [Fancyapps 6](https://fancyapps.com/)
 
 ## Install Production Build (Recommended)
 ### Required
@@ -55,7 +55,7 @@ If you need PHP, you have to go to [Install with Docker](#install-with-docker-op
 
 ## Install Main/ Develop Build
 ### Required
-- [Node.js](http://nodejs.org/en/download/) >= 18.17
+- [Node.js](http://nodejs.org/en/download/) >= 22
 - [npm](http://www.npmjs.com/get-npm) `npm i npm@latest -g`
 - [gulp-cli](https://www.npmjs.com/package/gulp-cli) `npm i gulp-cli@latest -g`
 
@@ -108,31 +108,31 @@ docker run --rm --interactive --tty --volume %cd%:/app composer create-project -
 Open [localhost:7701](http://localhost:7701) for Website.
 
 ## Project Commands
-|               | Description                                                                                                                              |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| gulp          | watch files and start [BrowserSync](https://www.npmjs.com/package/browser-sync) (only available with Docker)                             |
-| gulp build    | executes following tasks: cleanUp, favicon, font, img, js, jsLint, scss, scssLint, svg                                                   |
-| gulp lint     | executes following tasks: jsLint, scssLint                                                                                               |
-| gulp cleanUp  | clean up public folder                                                                                                                   |
-| gulp favicon  | generate favicons                                                                                                                        |
-| gulp font     | copy font files                                                                                                                          |
-| gulp img      | copy and compress images                                                                                                                 |
-| gulp js       | uglify, minify and concat js files                                                                                                       |
-| gulp jsLint   | checks js follows [lint rules](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/app/js-lint.js)                                |
-| gulp scss     | compile, minify and concat scss files                                                                                                    |
-| gulp scssLint | checks scss follows [lint rules](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/app/scss-lint.js)                            |
-| gulp thankYou | a small thank for you                                                                                                                    |
-| gulp svg      | copy and compress svg files                                                                                                              |
-| gulp watch    | watch favicon, font, img, js, scss and svg files                                                                                         |
+|               | Description                                                                                                   |
+|---------------|---------------------------------------------------------------------------------------------------------------|
+| gulp          | watch files and start [BrowserSync](https://www.npmjs.com/package/browser-sync) (only available with Docker)  |
+| gulp build    | executes following tasks: cleanUp, favicon, font, img, js, jsLint, scss, scssLint, svg                        |
+| gulp lint     | executes following tasks: jsLint, scssLint                                                                    |
+| gulp cleanUp  | clean up public folder                                                                                        |
+| gulp favicon  | generate favicons                                                                                             |
+| gulp font     | copy font files                                                                                               |
+| gulp img      | copy and compress images                                                                                      |
+| gulp js       | uglify, minify and concat js files                                                                            |
+| gulp jsLint   | checks js follows [lint rules](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/app/js-lint.js)     |
+| gulp scss     | compile, minify and concat scss files                                                                         |
+| gulp scssLint | checks scss follows [lint rules](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/app/scss-lint.js) |
+| gulp thankYou | a small thank for you                                                                                         |
+| gulp svg      | copy and compress svg files                                                                                   |
+| gulp watch    | watch favicon, font, img, js, scss and svg files                                                              |
 
 ## [`gulpfile-config.js`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/app/gulpfile-config.dist.js)
-|                     | Description                                                                                                                        |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| browserSyncConfig   | Required - Defines which config is used for [BrowserSync](https://www.npmjs.com/package/browser-sync) (default: browserSyncDocker) |
-| sourcePath          | Required - Path to raw files (default: src/)                                                                                       |
-| publicPath          | Required - Path to transpiled files (default: public/)                                                                             |
-| systemPath          | Optional - Alternative Path to transpiled files on CMS, ECS, PHP Framework, ... (default: path/to/system/)                         |
-| env                 | Required - Environment dev, test or prod (default: prod)                                                                            |
+|                   | Description                                                                                                                        |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| browserSyncConfig | Required - Defines which config is used for [BrowserSync](https://www.npmjs.com/package/browser-sync) (default: browserSyncDocker) |
+| sourcePath        | Required - Path to raw files (default: src/)                                                                                       |
+| publicPath        | Required - Path to transpiled files (default: public/)                                                                             |
+| systemPath        | Optional - Alternative Path to transpiled files on CMS, ECS, PHP Framework, ... (default: path/to/system/)                         |
+| env               | Required - Environment dev, test or prod (default: prod)                                                                           |
 
 ## Localization
 - [`src/locale/`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/locale/)

@@ -11,5 +11,6 @@ export default
     "sourcePath": "src/",
     "publicPath": "public/",
     "systemPath": "path/to/system/",
+    // "env": "dev"
     "env": "prod"
 }

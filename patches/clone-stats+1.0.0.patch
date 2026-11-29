@@ -1,0 +1,24 @@
+diff --git a/node_modules/clone-stats/index.js b/node_modules/clone-stats/index.js
+index e797cfe..08d5e68 100644
+--- a/node_modules/clone-stats/index.js
++++ b/node_modules/clone-stats/index.js
+@@ -1,9 +1,17 @@
+-var Stat = require('fs').Stats
++var fs = require('fs')
+ 
+ module.exports = cloneStats
+ 
++function newStats() {
++  // Node.js is cruel and emits deprecation if we don't build
++  // a `new Stats()` like this
++  var stats = Object.create(fs.Stats.prototype);
++  fs.Stats.prototype.constructor.call(stats);
++  return stats;
++}
++
+ function cloneStats(stats) {
+-  var replacement = new Stat
++  var replacement = newStats();
+ 
+   Object.keys(stats).forEach(function(key) {
+     replacement[key] = stats[key]
