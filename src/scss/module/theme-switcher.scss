@@ -1,7 +1,6 @@
 .theme-switcher {
     cursor: pointer;
     display: inline-block;
-    padding: 0 5px;
     position: relative;
 
     &::before {
@@ -44,6 +43,7 @@
     i,
     svg {
         color: $white;
+        padding-left: 3px;
         position: relative;
         z-index: 5;
     }

@@ -1,4 +1,4 @@
-/*global Fancybox getLocale*/
+/*global Fancybox getLocale getTranslation*/
 'use strict';
 
 /**
@@ -8,7 +8,8 @@
 */
 function initFancyapps() {
     (function($) {
-        let lang = getLocale(false);
+        let general = getTranslation('general');
+        let lang = general['fb-l10n'];
         let selector = '[data-fancybox], a[href$=".jpg"]';
         let options = {
             groupAll: true,

@@ -1,0 +1,28 @@
+diff --git a/node_modules/vinyl-fs/lib/dest/prepare.js b/node_modules/vinyl-fs/lib/dest/prepare.js
+index b3ea3d4..2d4525c 100644
+--- a/node_modules/vinyl-fs/lib/dest/prepare.js
++++ b/node_modules/vinyl-fs/lib/dest/prepare.js
+@@ -6,6 +6,14 @@ var fs = require('graceful-fs');
+ var Vinyl = require('vinyl');
+ var through = require('through2');
+ 
++function newStats() {
++  // Node.js is cruel and emits deprecation if we don't build
++  // a `new Stats()` like this
++  var stats = Object.create(fs.Stats.prototype);
++  fs.Stats.prototype.constructor.call(stats);
++  return stats;
++}
++
+ function prepareWrite(folderResolver, optResolver) {
+   if (!folderResolver) {
+     throw new Error('Invalid output folder');
+@@ -35,7 +43,7 @@ function prepareWrite(folderResolver, optResolver) {
+     file.path = writePath;
+     if (!file.isSymbolic()) {
+       var mode = optResolver.resolve('mode', file);
+-      file.stat = (file.stat || new fs.Stats());
++      file.stat = file.stat || newStats();
+       file.stat.mode = mode;
+     }
+ 

@@ -134,8 +134,8 @@ export function js() {
         'node_modules/vanilla-lazyload/dist/lazyload.js',
         'node_modules/cookieconsent/src/cookieconsent.js',
         'node_modules/@fancyapps/ui/dist/fancybox/fancybox.umd.js',
-        'node_modules/@fancyapps/ui/dist/fancybox/l10n/de.umd.js',
-        'node_modules/@fancyapps/ui/dist/fancybox/l10n/en.umd.js',
+        'node_modules/@fancyapps/ui/dist/fancybox/l10n/de_DE.umd.js',
+        'node_modules/@fancyapps/ui/dist/fancybox/l10n/en_EN.umd.js',
         config.sourcePath + 'js/plugin/**/*.js',
         config.sourcePath + 'js/module/**/*.js',
         config.sourcePath + 'js/scripts.js'
@@ -201,7 +201,7 @@ export function svg() {
 // thank you
 export function thankYou() {
     return new Promise(function(resolve, reject) {
-        console.log(chalk.redBright(' ♥ ') + chalk.bold('Thank you for using Gulp Skeleton 7!') + chalk.redBright(' ♥ '));
+        console.log(chalk.redBright(' ♥ ') + chalk.bold('Thank you for using Gulp Skeleton 8!') + chalk.redBright(' ♥ '));
         resolve();
     });
 }

@@ -6,6 +6,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [8.0.0] - 2026-11-29
+### Added
+- patch-package 8.0.1
+- patches/clone-stats+1.0.0.patch
+- patches/vinyl-fs+3.0.3.patch
+- allowScripts in [`package.json`](https://github.com/CodelineRed/gulp-skeleton/blob/main/package.json)
+- Domain general in [`module/_locale.js`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/js/module/_locale.js)
+
+### Changed
+- NodeJS requirement from >=18.17 to >=22
+- @fancyapps/ui 5.0.36 to 6.1.15
+- @fortawesome/fontawesome-free 6.6.0 to 7.3.1
+- chalk 5.3.0 to 6.0.1
+- del 7.1.0 to 9.0.1
+- gulp-autoprefixer 9.0.0 to 10.0.0
+- gulp-sass 5.1.0 to 6.0.1
+- jquery 3.7.1 to 4.1.0
+- sass 1.77.6 to 1.78.0
+- slick-carousel 1.8.1 to 2.0.0
+- postinstall in [`package.json`](https://github.com/CodelineRed/gulp-skeleton/blob/main/package.json)
+- initFancyapps() in [`module/fancyapps.js`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/js/module/fancyapps.js)
+- [`locale/de_de.php`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/locale/de_de.php)
+- [`locale/en_us.php`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/locale/en_us.php)
+- [`module/theme-switcher.scss`](https://github.com/CodelineRed/gulp-skeleton/blob/main/src/scss/module/theme-switcher.scss)
+- [`template/index.phtml`](https://github.com/CodelineRed/gulp-skeleton/blob/main/template/index.phtml)
+- [`partial/header.phtml`](https://github.com/CodelineRed/gulp-skeleton/blob/main/template/partial/header.phtml)
+- [`README.md`](https://github.com/CodelineRed/gulp-skeleton/blob/main/README.md)
+
 ## [7.1.0] - 2024-10-05
 ### Changed
 - [`docker-compose.yml`](https://github.com/CodelineRed/gulp-skeleton/blob/main/docker-compose.yml)
